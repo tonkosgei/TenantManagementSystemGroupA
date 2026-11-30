@@ -31,6 +31,7 @@ class LoginActivity : AppCompatActivity() {
             }
 
             val intent = Intent(this, MainActivity::class.java)
+            intent.putExtra("EMAIL", email)   // NEW: send the email to MainActivity
             startActivity(intent)
             finish()
         }
